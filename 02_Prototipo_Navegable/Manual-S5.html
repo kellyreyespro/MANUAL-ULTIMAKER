@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="ULTIMAKER S5 — Manual de Operación, Mantenimiento Preventivo, Correctivo y Diagnóstico. Autoridad del Canal de Panamá · División de Ingeniería · Laboratorio de impresión 3D.">
+  <meta name="author" content="Kelly Reyes">
+  <link rel="canonical" href="https://kellyreyespro.github.io/MANUAL-ULTIMAKER/">
+  <title>Manual UltiMaker S5</title>
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+  <link rel="stylesheet" href="css/styles.css">
+  <script>
+    /* Aplica el tema guardado antes de pintar para evitar parpadeo. */
+    try { var t = JSON.parse(localStorage.getItem('s5.tema')); if (t) document.documentElement.setAttribute('data-theme', t); } catch (e) {}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main" onclick="document.getElementById('main').focus(); return false;">Saltar al contenido</a>
+
+  <header class="topbar">
+    <button class="icon-btn menu-btn" id="menuBtn" type="button" aria-label="Abrir o cerrar el menú" aria-controls="sidebar">
+      <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+    <a class="brand" href="#/" aria-label="Inicio del manual">
+      <img class="brand-logo on-light" src="assets/icons/logo-acp.png" alt="Canal de Panamá"><img class="brand-logo on-dark" src="assets/icons/logo-acp-blanco.png" alt="" aria-hidden="true"><span class="brand-sep" aria-hidden="true"></span><span class="brand-text"><b>Manual UltiMaker S5</b><span>División de Ingeniería · Laboratorio de impresión 3D</span></span>
+    </a>
+    <div class="spacer"></div>
+    <button class="search-trigger" id="searchBtn" type="button" aria-label="Buscar en el manual (Ctrl + K)">
+      <svg class="i sm" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m20 20-3.5-3.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      <span>Buscar en el manual…</span><kbd>Ctrl K</kbd>
+    </button>
+    <a class="icon-btn s5-pdfbtn" id="pdfBtn" href="../01_Manual_PDF/Manual_Ultimaker_S5_V1.0.pdf" target="_blank" rel="noopener" aria-label="Abrir o descargar el manual en PDF" title="Abrir o descargar el manual en PDF">
+      <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M14 3v5h5M9 14h6M9 17h4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span>PDF</span>
+    </a>
+    <button class="icon-btn" id="themeBtn" type="button" aria-label="Cambiar entre modo claro y oscuro"></button>
+    <div class="read-progress" id="readProgress" aria-hidden="true"></div>
+  </header>
+
+  <div class="layout">
+    <nav class="sidebar" id="sidebar" aria-label="Navegación del manual"></nav>
+    <main class="main" id="main" tabindex="-1">
+      <noscript><div class="page"><p>Este manual necesita JavaScript habilitado en el navegador. No requiere conexión a internet. También puede consultar el <a href="../01_Manual_PDF/Manual_Ultimaker_S5_V1.0.pdf">manual en PDF</a>.</p></div></noscript>
+    </main>
+  </div>
+  <div class="scrim" id="scrim"></div>
+
+  <!-- Orden de carga: QR (local) → iconos → datos → núcleo → módulos -->
+  <script src="js/vendor/qrcode.js"></script>
+  <script src="js/icons.js"></script>
+  <script src="data/chapters.js"></script>
+  <script src="data/modules.js"></script>
+  <script src="data/search-index.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/modules.js"></script>
+  <script src="js/search.js"></script>
+  <script src="js/diagnostic.js"></script>
+  <script src="js/maintenance.js"></script>
+  <script src="js/calculator.js"></script>
+</body>
+</html>
