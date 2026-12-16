@@ -1,0 +1,23 @@
+FOTOS CON LICENCIA LIBRE (todas muestran una UltiMaker S5)
+
+foto_portada.jpg
+  Original recortado, sin rótulos. No se usa en el manual; es la base de foto_frontal_anotada.jpg.
+  Foto: Olaf Kosinsky, «2018-11-15 Messe formnext Frankfurt 1128». Licencia CC BY-SA 3.0 DE.
+  https://commons.wikimedia.org/wiki/File:2018-11-15_Messe_formnext_Frankfurt_1128.jpg
+
+foto_frontal_anotada.jpg
+  Misma foto, recortada y rotulada. Licencia CC BY-SA 3.0 DE: se distribuye con este crédito
+  y bajo la misma licencia.
+
+foto_cabezal.jpg
+  Foto: U.S. Air Force, Senior Airman Brooke Keisler. Dominio público. Recortada y rotulada.
+  https://commons.wikimedia.org/wiki/File:31st_MXG_innovates_through_3D_printing_%287346193%29.jpg
+
+foto_probundle.jpg
+  Foto: U.S. Air Force, Senior Airman Brooke Keisler. Dominio público. Recortada y rotulada.
+  https://commons.wikimedia.org/wiki/File:31st_MXG_innovates_through_3D_printing_%287346192%29.jpg
+
+foto_airmanager.jpg
+  Foto: Benoît Prieur, «Le French POC (Miribel) imprimante 3D». CC0.
+  Recortada, rotulada y con una etiqueta ajena difuminada.
+  https://commons.wikimedia.org/wiki/File:Le_French_POC_%28Miribel%29_imprimante_3D_%28septembre_2022%29.JPG

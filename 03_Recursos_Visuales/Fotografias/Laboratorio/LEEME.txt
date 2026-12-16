@@ -1,0 +1,18 @@
+FOTOGRAFÍAS DEL LABORATORIO (UltiMaker S5)
+
+Guarde aquí las fotografías propias que sustituyen a los espacios reservados
+del manual. La lista completa está en 04_Documentacion/Fotografias_Pendientes.md.
+
+  - Nombre del archivo: el código del espacio, por ejemplo FP-07.jpg
+    (también se aceptan .jpeg y .png).
+  - Pie de foto (opcional): un archivo de texto con el mismo código,
+    por ejemplo FP-07.txt, con una sola frase. Si no existe, se usa la
+    descripción del espacio reservado.
+  - Después ejecute, en 01_Manual_PDF/Fuente_Editable:
+        node generar.js
+        py -I generar_pdf.py
+    El espacio reservado se sustituye por la foto en el PDF y en el manual
+    interactivo, y la foto deja de figurar como pendiente.
+
+Las fotos deben ser de la S5 del laboratorio (no de otra impresora) y no
+deben mostrar personas identificables ni información interna.
