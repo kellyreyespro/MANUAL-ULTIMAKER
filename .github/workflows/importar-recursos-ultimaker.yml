@@ -1,0 +1,42 @@
+name: Importar recursos del manual UltiMaker S5
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/importar-recursos-ultimaker.yml
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Incorporar archivos del manual
+        shell: bash
+        run: |
+          set -euo pipefail
+          package=recursos-ultimaker-importar.zip
+          test -f "$package" || exit 0
+          python3 - "$package" <<'PY'
+          from pathlib import Path, PurePosixPath
+          from sys import argv
+          from zipfile import ZipFile
+
+          roots = {"01_Manual_PDF", "02_Prototipo_Navegable", "03_Recursos_Visuales", "04_Documentacion"}
+          with ZipFile(argv[1]) as archive:
+              members = archive.namelist()
+              assert len(members) == len(set(members)) == 274
+              for name in members:
+                  path = PurePosixPath(name)
+                  assert path.parts[0] in roots and ".." not in path.parts
+                  assert not Path(path).exists(), name
+              archive.extractall()
+          PY
+          git add -- 01_Manual_PDF 02_Prototipo_Navegable 03_Recursos_Visuales 04_Documentacion
+          git rm -- "$package"
+          git -c user.name=github-actions -c user.email=41898282+github-actions[bot]@users.noreply.github.com commit -m "Completar manual, imágenes y fuentes editables de UltiMaker S5"
+          git push origin HEAD:main
